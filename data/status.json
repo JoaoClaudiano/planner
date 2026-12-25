@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-25T13:16:11Z",
+  "last_check": "2026-12-25T22:33:38Z",
   "overall": "up",
   "components": {
     "web": {
@@ -16,13 +16,6 @@
     }
   },
   "history": [
-    {
-      "ts": "2026-11-13T14:07:22Z",
-      "web": "up",
-      "supabase": "up",
-      "pwa": "up",
-      "overall": "up"
-    },
     {
       "ts": "2026-11-13T23:20:48Z",
       "web": "up",
@@ -641,6 +634,13 @@
     },
     {
       "ts": "2026-12-25T13:16:11Z",
+      "web": "up",
+      "supabase": "up",
+      "pwa": "up",
+      "overall": "up"
+    },
+    {
+      "ts": "2026-12-25T22:33:38Z",
       "web": "up",
       "supabase": "up",
       "pwa": "up",
